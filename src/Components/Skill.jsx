@@ -6,7 +6,7 @@ import {
   SiRust, SiPython, SiNodedotjs, SiStellar, SiTypescript,
   SiReact, SiNextdotjs, SiExpress, SiMongodb, SiC,
   SiSolidity, SiEthereum as SiWeb3Dotjs, SiJavascript, SiTailwindcss,
-  SiHtml5, SiCss3, SiBootstrap, SiGithub, SiAdobephotoshop, SiCanva
+  SiHtml5, SiCss3, SiBootstrap, SiGithub, SiAdobephotoshop, SiCanva, SiFigma
 } from "react-icons/si";
 import { TbBrandCpp } from "react-icons/tb"; // Alternative for Cairo/C++ if needed
 
@@ -35,6 +35,7 @@ function Skill() {
     { name: "CSS", icon: <SiCss3 /> },
     { name: "Bootstrap", icon: <SiBootstrap /> },
     { name: "Git & Github", icon: <SiGithub /> },
+    { name: "Figma", icon: <SiFigma /> },
     { name: "Photoshop", icon: <SiAdobephotoshop /> },
     { name: "Canva", icon: <SiCanva /> },
   ];

@@ -16,19 +16,21 @@ function About() {
             <h2 className="section__title">About Me</h2>
 
             <p className="about__description" id="app">
-              I’m a passionate developer with 3 years of experience building
-              full-stack applications and exploring emerging technologies. My
-              work spans across Web3, Bitcoin, Rust, and modern JavaScript
-              frameworks like React, Next.js, and Node.js, where I focus on
-              creating polished, production-ready solutions. I currently work for a startup company, where I thrive in a fast-paced environment and contribute to building innovative products. Over the years,
-              I’ve built diverse projects including learning management systems,
-              Bitcoin offline transaction simulators, and AI-powered platforms
-              for education, while also experimenting with graphic design to
-              bring creativity into my builds. I enjoy hackathons, pushing
-              myself to learn advanced coding concepts, and finding fun, unique
-              ways to share my journey—whether through writing, collaboration,
-              or even rap. My mission is simple: keep learning, keep building,
-              and use technology to solve real problems.
+              I’m a passionate developer and creative designer with 5 years of
+              experience building full-stack applications, digital designs, and
+              exploring emerging technologies. My work spans across Web3,
+              Bitcoin, Rust, and modern JavaScript frameworks like React,
+              Next.js, and Node.js, combined with UI/UX design in Figma and visual
+              branding in Photoshop and Canva. I currently work for a startup
+              company, where I thrive in a fast-paced environment and contribute
+              to building innovative products. Over the years, I’ve built diverse
+              projects including learning management systems, Bitcoin offline
+              transaction simulators, and AI-powered platforms for education,
+              consistently bringing visual polish and user-centric design into my
+              builds. I enjoy hackathons, pushing myself to learn advanced coding
+              concepts, and finding fun, unique ways to share my journey—whether
+              through writing, collaboration, or even rap. My mission is simple:
+              keep learning, keep building, and use technology to solve real problems.
             </p>
 
             <a href="#contact" className="button">
