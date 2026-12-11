@@ -7,6 +7,7 @@ import "./assets/css/styles.css";
 import Home from "./Components/Home";
 import Header from "./Components/Header";
 import About from "./Components/About";
+import Experience from "./Components/Experience";
 import Skill from "./Components/Skill";
 import Services from "./Components/Services";
 import Projects from "./Components/Projects";
@@ -23,6 +24,7 @@ function App() {
       <Header></Header>
       <Home></Home>
       <About></About>
+      <Experience></Experience>
       <Skill></Skill>
       <Services></Services>
       <Projects></Projects>

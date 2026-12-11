@@ -1,67 +1,120 @@
-
-import { useTrail, useSpring, animated } from "react-spring";
+import { useState } from "react";
+import { useSpring, animated } from "react-spring";
 import { useInView } from "react-intersection-observer";
 
 import {
-  SiRust, SiPython, SiNodedotjs, SiStellar, SiTypescript,
-  SiReact, SiNextdotjs, SiExpress, SiMongodb, SiC,
-  SiSolidity, SiEthereum as SiWeb3Dotjs, SiJavascript, SiTailwindcss,
-  SiHtml5, SiCss3, SiBootstrap, SiGithub, SiAdobephotoshop, SiCanva, SiFigma
+  SiRust,
+  SiPython,
+  SiNodedotjs,
+  SiTypescript,
+  SiReact,
+  SiNextdotjs,
+  SiExpress,
+  SiMongodb,
+  SiCplusplus,
+  SiSolidity,
+  SiEthereum,
+  SiJavascript,
+  SiTailwindcss,
+  SiGithub,
+  SiFigma,
+  SiAdobephotoshop,
+  SiCanva,
+  SiDocker,
+  SiKubernetes,
+  SiPostgresql,
+  SiRedis,
+  SiMysql,
+  SiLinux,
+  SiAmazonwebservices,
+  SiNginx,
+  SiFlask,
+  SiGraphql,
+  SiGnubash,
+  SiGithubactions,
+  SiAnsible,
+  SiTableau,
+  SiOpenai,
+  SiBitcoin
 } from "react-icons/si";
-import { TbBrandCpp } from "react-icons/tb"; // Alternative for Cairo/C++ if needed
+import { FaBrain, FaChartBar } from "react-icons/fa";
+import { TbBrandCpp, TbRobot, TbPrompt } from "react-icons/tb";
+
+const skills = [
+  // AI & Data Annotation
+  { name: "LLM Benchmarking", category: "ai", icon: <SiOpenai /> },
+  { name: "RLHF & SFT", category: "ai", icon: <FaBrain /> },
+  { name: "CUA Agents", category: "ai", icon: <TbRobot /> },
+  { name: "Prompt Engineering", category: "ai", icon: <TbPrompt /> },
+
+  // Programming & Backend
+  { name: "Rust (Tokio/Actix)", category: "backend", icon: <SiRust /> },
+  { name: "Python (Flask/Asyncio)", category: "backend", icon: <SiPython /> },
+  { name: "C / C++", category: "backend", icon: <SiCplusplus /> },
+  { name: "TypeScript", category: "backend", icon: <SiTypescript /> },
+  { name: "JavaScript", category: "backend", icon: <SiJavascript /> },
+  { name: "Node.js & Express", category: "backend", icon: <SiNodedotjs /> },
+  { name: "Flask", category: "backend", icon: <SiFlask /> },
+  { name: "GraphQL & REST", category: "backend", icon: <SiGraphql /> },
+  { name: "Bash / Shell", category: "backend", icon: <SiGnubash /> },
+
+  // Web3 & Blockchain
+  { name: "Bitcoin RPC", category: "backend", icon: <SiBitcoin /> },
+  { name: "Cairo (Starknet)", category: "backend", icon: <TbBrandCpp /> },
+  { name: "Solidity", category: "backend", icon: <SiSolidity /> },
+  { name: "Web3.js", category: "backend", icon: <SiEthereum /> },
+
+  // Databases, DevOps & Analytics
+  { name: "PostgreSQL", category: "infra", icon: <SiPostgresql /> },
+  { name: "MongoDB", category: "infra", icon: <SiMongodb /> },
+  { name: "Redis", category: "infra", icon: <SiRedis /> },
+  { name: "MySQL", category: "infra", icon: <SiMysql /> },
+  { name: "Docker", category: "infra", icon: <SiDocker /> },
+  { name: "Kubernetes", category: "infra", icon: <SiKubernetes /> },
+  { name: "Linux Admin", category: "infra", icon: <SiLinux /> },
+  { name: "AWS & Cloud", category: "infra", icon: <SiAmazonwebservices /> },
+  { name: "NGINX", category: "infra", icon: <SiNginx /> },
+  { name: "Ansible", category: "infra", icon: <SiAnsible /> },
+  { name: "GitHub Actions", category: "infra", icon: <SiGithubactions /> },
+  { name: "Tableau & Power BI", category: "infra", icon: <SiTableau /> },
+  { name: "Excel & Analytics", category: "infra", icon: <FaChartBar /> },
+
+  // Frontend & Design
+  { name: "React.js", category: "frontend", icon: <SiReact /> },
+  { name: "Next.js", category: "frontend", icon: <SiNextdotjs /> },
+  { name: "Express.js", category: "backend", icon: <SiExpress /> },
+  { name: "Tailwind CSS", category: "frontend", icon: <SiTailwindcss /> },
+  { name: "Git & GitHub", category: "infra", icon: <SiGithub /> },
+  { name: "Figma", category: "frontend", icon: <SiFigma /> },
+  { name: "Photoshop", category: "frontend", icon: <SiAdobephotoshop /> },
+  { name: "Canva", category: "frontend", icon: <SiCanva /> }
+];
+
+const categories = [
+  { id: "all", label: "All" },
+  { id: "ai", label: "AI & LLM" },
+  { id: "backend", label: "Systems & Web3" },
+  { id: "infra", label: "Data & Cloud" },
+  { id: "frontend", label: "Frontend & Design" }
+];
 
 function Skill() {
-  // useInView hook to track visibility of the skill section
-  const [ref, inView] = useInView({ threshold: 0.2 });
+  const [activeCategory, setActiveCategory] = useState("all");
+  const [ref, inView] = useInView({ threshold: 0.1, triggerOnce: true });
 
-  // Array of skills with Icons
-  const skills = [
-    { name: "RUST", icon: <SiRust /> },
-    { name: "Python", icon: <SiPython /> },
-    { name: "Nodejs", icon: <SiNodedotjs /> },
-    { name: "Stellar Soroban", icon: <SiStellar /> },
-    { name: "TypeScript", icon: <SiTypescript /> },
-    { name: "Reactjs", icon: <SiReact /> },
-    { name: "Nextjs", icon: <SiNextdotjs /> },
-    { name: "Expressjs", icon: <SiExpress /> },
-    { name: "MongoDB", icon: <SiMongodb /> },
-    { name: "C", icon: <SiC /> },
-    { name: "Cairo", icon: <TbBrandCpp /> }, // Using C++ icon as proxy for C-like/Cairo if specific missing
-    { name: "Solidity", icon: <SiSolidity /> },
-    { name: "Web3.js", icon: <SiWeb3Dotjs /> },
-    { name: "Javascript", icon: <SiJavascript /> },
-    { name: "Tailwind CSS", icon: <SiTailwindcss /> },
-    { name: "HTML", icon: <SiHtml5 /> },
-    { name: "CSS", icon: <SiCss3 /> },
-    { name: "Bootstrap", icon: <SiBootstrap /> },
-    { name: "Git & Github", icon: <SiGithub /> },
-    { name: "Figma", icon: <SiFigma /> },
-    { name: "Photoshop", icon: <SiAdobephotoshop /> },
-    { name: "Canva", icon: <SiCanva /> },
-  ];
-
-
-  // Define animations for each skill item using useTrail
-  const trail = useTrail(skills.length, {
-    from: { opacity: 0, transform: "translateX(-20px)" },
-    to: {
-      opacity: inView ? 1 : 0,
-      transform: inView ? "translateX(0)" : "translateX(-20px)",
-    },
-    config: { mass: 1, tension: 200, friction: 20 },
-    delay: 200,
-  });
-
-  // Animation props for the whole section using useSpring
   const sectionAnimationProps = useSpring({
     opacity: inView ? 1 : 0,
-    transform: inView ? "translateY(0)" : "translateY(50px)",
-    config: { mass: 1, tension: 120, friction: 20 },
+    transform: inView ? "translateY(0)" : "translateY(40px)",
+    config: { mass: 1, tension: 140, friction: 22 }
   });
+
+  const visibleSkills =
+    activeCategory === "all"
+      ? skills
+      : skills.filter((skill) => skill.category === activeCategory);
 
   return (
     <div>
-      {/* */}
       <section className="skills section" id="skills" ref={ref}>
         <animated.div
           style={sectionAnimationProps}
@@ -69,14 +122,16 @@ function Skill() {
         >
           <div className="skills__data">
             <h3 className="section__subtitle">
-              Favorite <span>Skills</span>
+              Core <span>Capabilities</span>
             </h3>
 
             <h2 className="section__title">My Skills</h2>
 
             <p className="skills__description">
-              I can develop projects for you, utilizing a wide range of skills,
-              including...
+              Spanning AI alignment &amp; LLM evaluation (RLHF, SFT, CUA
+              trajectories), systems engineering in Rust, Python &amp; C/C++,
+              Web3/Bitcoin infrastructure, cloud DevOps, BI analytics, and
+              UI/UX design.
             </p>
 
             <a href="#projects" className="button">
@@ -85,6 +140,7 @@ function Skill() {
             <br />
             <a
               target="_blank"
+              rel="noreferrer"
               href="https://www.canva.com/design/DAG7ydnqfEU/99TJ1YYajC_7RfL3bA73pg/view?utm_content=DAG7ydnqfEU&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h6cfdabf1bf"
               className="button"
               style={{ marginTop: "10px" }}
@@ -94,16 +150,27 @@ function Skill() {
           </div>
 
           <div className="skills__content">
-            <div className="skills__grid">
-              {trail.map((props, index) => (
-                <animated.div
-                  key={index}
-                  style={props}
-                  className="skills__item"
+            <div className="skills__tabs" role="tablist" aria-label="Skill category filter">
+              {categories.map((cat) => (
+                <button
+                  key={cat.id}
+                  type="button"
+                  role="tab"
+                  aria-selected={activeCategory === cat.id}
+                  className={`skills__tab ${activeCategory === cat.id ? "active" : ""}`}
+                  onClick={() => setActiveCategory(cat.id)}
                 >
-                  <span className="skills__icon">{skills[index].icon}</span>
-                  <span className="skills__name">{skills[index].name}</span>
-                </animated.div>
+                  {cat.label}
+                </button>
+              ))}
+            </div>
+
+            <div className="skills__grid">
+              {visibleSkills.map((skill) => (
+                <div key={skill.name} className="skills__item">
+                  <span className="skills__icon">{skill.icon}</span>
+                  <span className="skills__name">{skill.name}</span>
+                </div>
               ))}
             </div>
           </div>

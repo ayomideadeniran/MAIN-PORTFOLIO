@@ -40,12 +40,13 @@ function Home() {
                 {/* Content will be typed here */}
               </h1>
 
-              <h3 className="home__education">Software Engineer</h3>
+              <h3 className="home__education">AI/LLM Trainer &amp; Software Engineer</h3>
               <p className="home__description">
-                AI specialist and open-source developer focused on building
-                reliable systems with Rust, C, Python, and JavaScript. I work
-                remotely, contribute to open-source, bounties, Hackerthons and mentor
-                students on solving real-world problems using AI.
+                Software Engineer, Web3 Engineer, and AI/LLM Specialist with 5+
+                years of experience. Focused on AI model training, RLHF/SFT
+                evaluation, and Computer-Using Agent (CUA) workflows with
+                Turing, SME Careers, Mercor, and leading AI research labs—alongside
+                building high-performance Rust, Python, and Web3 systems.
               </p>
               <a href="#contact" className="button">
                 {" "}

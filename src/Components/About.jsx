@@ -16,21 +16,28 @@ function About() {
             <h2 className="section__title">About Me</h2>
 
             <p className="about__description" id="app">
-              I’m a passionate developer and creative designer with 5 years of
-              experience building full-stack applications, digital designs, and
-              exploring emerging technologies. My work spans across Web3,
-              Bitcoin, Rust, and modern JavaScript frameworks like React,
-              Next.js, and Node.js, combined with UI/UX design in Figma and visual
-              branding in Photoshop and Canva. I currently work for a startup
-              company, where I thrive in a fast-paced environment and contribute
-              to building innovative products. Over the years, I’ve built diverse
-              projects including learning management systems, Bitcoin offline
-              transaction simulators, and AI-powered platforms for education,
-              consistently bringing visual polish and user-centric design into my
-              builds. I enjoy hackathons, pushing myself to learn advanced coding
-              concepts, and finding fun, unique ways to share my journey—whether
-              through writing, collaboration, or even rap. My mission is simple:
-              keep learning, keep building, and use technology to solve real problems.
+              I’m an Experienced Software Engineer, Web3 Engineer, and AI/LLM
+              Specialist with 5+ years of experience architecting high-performance
+              backend systems, system-level software, and evaluation pipelines
+              for Computer-Using Agents (CUAs). I actively train, benchmark, and
+              evaluate frontier AI models through RLHF, SFT dataset curation,
+              multi-turn QA auditing, and gold-standard agentic trajectories
+              across platforms including <strong>Turing</strong>,{" "}
+              <strong>SME Careers</strong>, <strong>Mercor</strong>, and
+              independent AI research projects.
+              <br />
+              <br />
+              On the engineering side, I build scalable systems and open-source
+              infrastructure with <strong>Rust</strong> (Tokio, Actix-web),{" "}
+              <strong>Python</strong>, <strong>C/C++</strong>,{" "}
+              <strong>TypeScript/React</strong>, and <strong>Cairo</strong>—with
+              contributions across the <strong>Rust-Bitcoin Ecosystem</strong>,{" "}
+              <strong>Drips</strong>, and <strong>Only Dust</strong>—while
+              applying UI/UX and visual design skills in Figma, Photoshop, and
+              Canva. I’m also the founder and operator of an online learning app
+              combining AI and Web3 to support students with dyslexia and autism
+              (currently seeking grants and sponsors), and I’m open to remote
+              contracts and freelance opportunities.
             </p>
 
             <a href="#contact" className="button">

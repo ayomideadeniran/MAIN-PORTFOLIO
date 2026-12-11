@@ -1,76 +1,82 @@
 # AYOMIDE ADENIRAN
-**Email:** ayomideratata@gmail.com | **Phone:** +234 811 893 8941 / +234 708 380 4765  
-**Location:** Kaduna State, Nigeria  
+**Email:** ayomideratata@gmail.com | **Phone:** +234 8118938941 / +234 708 380 4765  
 **Links:** [Portfolio](https://knightsdev-portfolio.vercel.app/) | [GitHub](https://github.com/ayomideadeniran) | [LinkedIn](https://www.linkedin.com/in/ayomide-adeniran-bb3ba930b/)
 
 ---
 
 ## PROFESSIONAL SUMMARY
 
-Versatile and results-driven **Software Engineer & Creative Designer** with **5+ years of experience** spanning digital design, UI/UX design, and full-stack software development. Proven track record of conceptualizing and executing end-to-end digital experiences—from wireframing and prototyping responsive web and mobile interfaces in **Figma**, to producing high-impact visual designs, branding collateral, and marketing graphics using **Adobe Photoshop** and **Canva**. Adept at translating complex product requirements into clean, user-centric visual layouts while maintaining brand consistency. Comfortable driving projects independently or collaborating in agile cross-functional teams to deliver polished, production-ready creative and technical solutions.
+Experienced **Software Engineer, Web3 Engineer, and AI/LLM Specialist** with **5+ years of experience** architecting high-performance backend systems, system-level software, and evaluation pipelines for **Computer-Using Agents (CUAs)**. Proven track record benchmarking agentic LLMs, authoring technical demonstrations, and engineering scalable applications with **Rust** and **Python**, alongside AI model training and RLHF/SFT alignment across **Turing**, **SME Careers**, **Mercor**, and independent remote AI research projects. Passionate about pushing the boundaries of AI capabilities in complex reasoning, code generation, and secure execution.
+
+**Availability & Initiatives:** Always open to taking on all types of contracts and freelance gigs at any time. Founder and operator of an online learning app that incorporates Web3 and utilizes AI to assist students facing learning challenges and difficulties with studying, such as dyslexia and autism. The app is currently seeking grants and sponsors.
 
 ---
 
-## CORE SKILLS & TOOLING
+## SKILLS
 
-### Creative & Digital Design
-- **UI/UX Design:** User Interface & Experience Design, Wireframing, User Journey Flows, Interactive Prototyping, Design Systems, Mobile & Web Interface Design.
-- **Graphic & Brand Design:** Visual Identity & Branding, Marketing Graphics, Social Media Content, Visual Layouts, Typography & Color Theory, Presentation Design.
-- **Creative Software:** **Figma**, **Adobe Photoshop**, **Canva**, Video & Image Editing, Digital Asset Preparation.
-- **Core Strengths:** Creative Concept Development, Design Guideline Adherence, Autonomous Execution, Cross-Functional Technical Alignment.
-
-### Technical & Engineering
-- **Languages:** Rust, JavaScript (ES6+), TypeScript, Python, C/C++, Cairo, HTML5, CSS3, SQL.
-- **Frameworks & Libraries:** React.js, Next.js, Node.js, Express.js, Tailwind CSS, Actix-web, Flask.
-- **Architecture & Infrastructure:** RESTful APIs, Web3/Smart Contracts (Starknet, Bitcoin), Git/GitHub, Docker, Linux administration.
+- **Programming & Scripting:** Systems engineering with **Rust** (Tokio, Actix-web, Serde, Rayon) and **C/C++**; advanced **Python** (Asyncio, Flask, PyTest); **JavaScript**, **TypeScript**, **Cairo** (Starknet), **SQL**, and **Bash / Shell Scripting**.
+- **AI & Data Annotation:** LLM benchmarking, qualitative/quantitative error analysis, **RLHF** & **SFT** data alignment, **Computer-Using Agent (CUA)** trajectory simulation/validation across desktop and browser environments, multi-step prompt engineering, dataset curation, and deterministic test environment setup.
+- **Backend & Frameworks:** Rust (**Actix-web, Tokio, Rocket, Serde**), **Node.js**, **Express.js**, **Python Flask**, **React.js**, **Next.js**, **Tailwind CSS**, RESTful APIs, GraphQL schemas, and distributed microservices.
+- **Databases & Infrastructure:** **PostgreSQL**, **MongoDB**, **Redis**, **MySQL**, **Docker**, **Kubernetes**, **GitHub Actions** CI/CD, **NGINX**, **Linux** administration (Ubuntu/Debian, Arch), **Ansible**, **AWS**, and **DigitalOcean**.
+- **Data & Analytics:** **Power BI**, **Tableau**, and advanced **Excel** (formula modeling, data modeling, automated macros, statistical validation).
+- **Creative & UI/UX Design:** **Figma** (UI/UX design, wireframing, prototyping), **Adobe Photoshop**, and **Canva** (brand assets, presentations, social media graphics).
+- **Development Environment:** macOS, Linux (Ubuntu/Debian, Arch), Windows; remote SSH workflows, terminal multiplexing, and isolated virtualized testing environments.
 
 ---
 
 ## PROFESSIONAL EXPERIENCE
 
-### Creative & Digital Designer / UI-UX Designer *(Freelance & Independent Projects)*
-**Remote** | *2021 – Present*
-- Spearheaded visual design, branding, and UI/UX assets across 15+ client and independent projects, achieving consistent visual identity and elevated engagement.
-- Crafted intuitive, user-friendly web and mobile interface mockups, wireframes, and interactive click-through prototypes in **Figma** to validate concepts before engineering.
-- Designed high-converting promotional banners, pitch decks, and social media campaigns using **Adobe Photoshop** and **Canva**, tailoring designs to target demographics.
-- Produced, edited, and optimized digital multimedia (images, vectors, and video clips) for rapid loading and seamless rendering across digital channels.
-- Collaborated closely with stakeholders and developers to uphold strict brand guidelines, conduct layout audits, and iteratively refine UX based on user feedback.
+### LLM Trainer & Data Annotator — **Turing**
+*December 2025 – January 2026*
+- Partnered with AI research teams to train and refine agentic models executing desktop and browser-based automation workflows.
+- Engineered gold-standard reasoning trajectories for CUA models, illustrating environment setup, command-line executions, and SQL/Python analytical pipelines.
+- Diagnosed key failure modes in tool invocation and decision-making logic, refining prompt structures and agent training data to enhance execution safety and speed.
+- Structured event-level logging (clicks, keystrokes, system state changes) to guarantee 100% technical reproducibility across Linux and Windows target platforms.
 
-### Software Engineer & AI Contributor
-**Independent / Distributed Teams (OnlyDust, Drips, Turing, Scaler)** | *2024 – Present*
-- Architected and shipped scalable frontend interfaces and backend services using React, TypeScript, and Rust, ensuring pixel-perfect fidelity with design prototypes.
-- Authored structured technical demonstrations and evaluated Computer-Using Agent (CUA) workflows across multimodal desktop and browser environments.
-- Streamlined developer documentation, created reusable UI components, and improved codebase maintainability across open-source Web3 and AI repositories.
+### Data Annotator & Quality Assurance (QA) Evaluator — **SME Careers**
+- Curate and annotate domain-specific datasets to optimize supervised fine-tuning (SFT) and reinforcement learning from human feedback (RLHF).
+- Execute rigorous quality control and quantitative error analysis on LLM responses to ensure factual precision and alignment with task safety parameters.
+- Audit screen recordings and agent trajectories to enforce compliance with evaluation rubrics, ensuring high data fidelity.
+- Validate dataset integrity across multi-turn interactions by measuring task verifiability, technical clarity, and execution accuracy.
 
-### Founder & Product Lead — Educational AI Platform
-*2024 – Present*
-- Spearheaded the end-to-end product vision, UI/UX design, and technical build of an AI-driven learning platform tailored for neurodivergent students (dyslexia and autism).
-- Designed complete visual identity, investor pitch decks (Canva), and application design systems (Figma), ensuring optimal accessibility, readability, and contrast standards.
+### AI Data Contributor & LLM Evaluation Specialist — **Mercor & Independent Remote Projects**
+*March 2025 – February 2026*
+- Accelerate AI model training and evaluation workflows by authoring high-precision technical demonstrations and multi-modal annotated datasets.
+- Benchmark model capabilities across complex coding, multi-step reasoning, and system administration tasks to diagnose critical failure cases.
+- Develop structured annotation schemas and deterministic evaluation environments that elevate model output accuracy and reliability.
+- Simulate end-to-end computer-use agent trajectories within isolated Linux environments covering advanced bash scripting and system operations.
+
+### Software Engineer (Open-Source Contributor) — **Rust-Bitcoin Ecosystem**
+*February 2026 – Present*
+- Engineer open-source Bitcoin infrastructure tools using Rust, optimizing cryptographic and networking performance.
+- Develop and review idiomatic, memory-safe Rust modules supporting high-throughput Bitcoin RPC protocols and wallet functionality.
+- Expand test suite coverage and draft detailed developer documentation to increase library robustness and reduce integration friction.
+- Drive technical design discussions and peer reviews across distributed open-source developer communities via GitHub.
+
+### Software Engineer (Open-Source Contributor) — **Drips**
+*March 2025 – November 2025*
+- Contributed to high-throughput backend infrastructure, Web3 integrations, and developer tooling across distributed open-source repositories.
+- Architected and submitted pull requests implementing performance optimizations and feature additions aligned with core repository standards.
+- Streamlined API documentation and code maintainability, drastically reducing onboarding complexity for incoming open-source contributors.
+- Expanded unit test suites to elevate crate reliability and minimize regression risk in production releases.
+
+### Software Engineer (Open-Source Contributor) — **Only Dust**
+*July 2024 – October 2025*
+- Designed and optimized high-performance Rust backend services and TypeScript integrations for Web3/DeFi applications on Starknet and Ethereum.
+- Enhanced memory safety and asynchronous concurrency patterns in Rust microservices, achieving significant reductions in task execution latency.
+- Refactored legacy codebases to introduce modern architectural patterns, boosting system reliability by 30%.
+
+### Software Engineer — **African Leadership Experience (ALX)**
+*April 2023 – June 2024*
+- Architected and deployed a full-stack, full-lifecycle AirBnB web application platform using modern backend and database solutions.
+- Automated build, test, and deployment workflows by building robust CI/CD pipelines, accelerating release cycles.
+- Configured Datadog for real-time application performance monitoring (APM) and server health metrics, establishing targeted log alerts for proactive fault detection.
 
 ---
 
-## SELECTED PROJECTS
+## EDUCATION
 
-### SafeRoute Nigeria 🚦
-*Full-Stack Engineer & UI Designer | React, Node.js, Tailwind CSS, Figma*
-- Designed the user flow and clean dashboard interface in Figma before implementing the responsive React frontend.
-- Built a safety-first platform delivering real-time road alerts, SMS/USSD feedback collection, and transporter incentive tracking.
-
-### Educational AI Agent System 🎓
-*UI/UX & Full-Stack Engineer | React, Node.js, Google Gemini, Figma, Canva*
-- Designed intuitive multi-step learning dashboards and visual curriculum roadmaps in Figma.
-- Integrated AI agents with personalized recommendations and clean visual layouts to support student comprehension.
-
-### PIFP (Predict Tomorrow's Economy)
-*Frontend & Interface Designer | React, Cairo, Starknet, Tailwind CSS*
-- Crafted user-centric Web3 interface facilitating frictionless wallet connection, prediction staking, and real-time state visualization.
-
----
-
-## EDUCATION & CERTIFICATIONS
-
-- **Software Engineering Diploma** — African Leadership Experience (ALX) *(2023 – 2024)*
-- **Coursework Certificate in Introduction to Psychology** — Yale University *(Human Perception & Cognitive Science)*
-- **AltSchool Africa** — Backend Engineering & Distributed Systems *(2021 – 2025)*
-- **Certifications:** Certified Web Developer & AI Practitioner | Tech Mentor & Digital Skills Educator
-
+- **Software Engineering Diploma** — *African Leadership Experience (ALX)* *(April 2023 – June 2024)*  
+  Completed rigorous 12-month full-stack software engineering program covering backend systems, DevOps, data structures, and algorithms.
+- **Coursework Certificate in Introduction to Psychology** — *Yale University* *(January 2024 – May 2024)*  
+  Studied foundational cognitive science, human perception, decision-making, and behavioral psychology to inform AI alignment and user-centric design.

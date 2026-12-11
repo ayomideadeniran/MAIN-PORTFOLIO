@@ -1,6 +1,3 @@
-import ScrollReveal from "./ScrollReveal";
-
-
 import { FiGithub, FiLinkedin, FiTwitter, FiMail } from "react-icons/fi";
 
 function Footer() {
@@ -16,8 +13,8 @@ function Footer() {
               Ayomide
             </a>
             <p className="footer__description">
-              Building digital experiences that matter.<br />
-              Productivity, Innovation, Technology.
+              AI/LLM Specialist &amp; Software Engineer.<br />
+              Training frontier AI &amp; building scalable systems.
             </p>
           </div>
 
@@ -27,6 +24,7 @@ function Footer() {
             <ul className="footer__links">
               <li><a href="#home" className="footer__link">Home</a></li>
               <li><a href="#about" className="footer__link">About</a></li>
+              <li><a href="#experience" className="footer__link">Experience</a></li>
               <li><a href="#projects" className="footer__link">Projects</a></li>
               <li><a href="#skills" className="footer__link">Skills</a></li>
             </ul>
@@ -34,7 +32,7 @@ function Footer() {
 
           {/* Socials & Contact */}
           <div className="footer__socials-wrapper">
-            <h3 className="footer__title">Let's Connect</h3>
+            <h3 className="footer__title">Let&apos;s Connect</h3>
             <div className="footer__social">
               <a href="https://github.com/ayomideadeniran" target="_blank" rel="noreferrer" className="footer__social-link" aria-label="GitHub">
                 <FiGithub />
@@ -56,7 +54,7 @@ function Footer() {
           <p className="footer__copy">
             &#169; {currentYear} Ayomide Adeniran. All rights reserved.
           </p>
-          <span className="footer__note">Made with ❤️ for Web3</span>
+          <span className="footer__note">Made with ❤️ for AI &amp; Web3</span>
         </div>
       </div>
     </footer>

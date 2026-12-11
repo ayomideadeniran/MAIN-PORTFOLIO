@@ -104,6 +104,12 @@ function Header() {
               </li>
 
               <li className="nav__item">
+                <a href="#experience" className="nav__link" onClick={handleCloseClick}>
+                  Experience
+                </a>
+              </li>
+
+              <li className="nav__item">
                 <a href="#skills" className="nav__link" onClick={handleCloseClick}>
                   Skills
                 </a>
